@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.2.3</title>
+      <pubDate>Sun, 20 Dec 2026 09:26:11 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Il gesto con quattro dita funziona anche dopo che il Mac è andato in stop.</li><li>Un&#x27;app che non sta in nessuna scena (un avviso di LuLu o 1Password, un file aperto in Anteprima) non ti porta più in Varie: compare sopra la scena in cui sei.</li><li>Il menu della barra dei menu non elenca più le scene: per cambiare scena usa il dock o ⌃⌥1…9.</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.2.3/Sipario.zip" sparkle:edSignature="kYwhf3maEJIHggsltD7e96ULLhIScDos4oiMHhku8jcg+/JhwhFCMi5LtPBxZZc7QQ29HK9cDsXNDa7x2vo+AQ==" length="5601235" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.2.2</title>
       <pubDate>Sat, 19 Dec 2026 15:55:24 GMT</pubDate>
       <sparkle:version>10</sparkle:version>

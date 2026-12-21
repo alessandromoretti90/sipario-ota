@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.2.5</title>
+      <pubDate>Mon, 21 Dec 2026 08:56:17 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Le etichette col nome stanno sempre sopra la loro icona, anche dopo il risveglio del Mac o quando colleghi e scolleghi uno schermo: prima potevano restare qualche icona più in là, per esempio «Cestino» mentre ci trascinavi sopra un file.</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.2.5/Sipario.zip" sparkle:edSignature="aW7LQIYhrj7nE/KimX4Swxq3Ix0OEHFqMBv7OYYyOGjExt08k9wp+8unrm74DCztBn4cYBN0pG+yD7qGg8+WAw==" length="5621853" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.2.4</title>
       <pubDate>Sun, 20 Dec 2026 09:47:31 GMT</pubDate>
       <sparkle:version>12</sparkle:version>

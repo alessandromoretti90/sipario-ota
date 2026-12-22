@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.2.7</title>
+      <pubDate>Tue, 22 Dec 2026 14:07:05 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Il Dock di macOS nascosto non fa più spuntare dal bordo le icone delle app che chiedono attenzione</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.2.7/Sipario.zip" sparkle:edSignature="f9IKhmNw2TyVRh0FG7VlTu47p/jygT9q9MmnqQpcf8huBJy+UC59YPeA3iscm76fI8Fq8LFlKSd3d823fG/gDw==" length="5627700" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.2.6</title>
       <pubDate>Tue, 22 Dec 2026 08:05:53 GMT</pubDate>
       <sparkle:version>14</sparkle:version>

@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.3</title>
+      <pubDate>Wed, 23 Dec 2026 09:18:06 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>La scena Varie non c&#x27;è più: le app aperte che non stanno in nessuna scena compaiono a destra in Sipario, prima del Cestino, come nel Dock di macOS. Un clic le porta davanti, un altro le nasconde.</li><li>In Impostazioni, Generali scegli su quale schermo sta Sipario. Se lo scolleghi passa sul principale e torna quando lo ricolleghi.</li><li>Se Sipario non entra nello schermo si rimpicciolisce da solo.</li><li>Una registrazione di QuickTime non sparisce più quando cambi scena.</li><li>Il Dock di macOS nascosto, se esce da solo aprendo un&#x27;app, rientra subito.</li><li>L&#x27;animazione del cambio di scena è più fluida.</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.3/Sipario.zip" sparkle:edSignature="m6kC4mTqSPniNa1vWNy4KG0WwtbHpYWiIuPMA984YkVHSXnChTDUwlZg3kPAVINKxr4pY/Lc37ZN9Df6AbmCAA==" length="5691853" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.2.7</title>
       <pubDate>Tue, 22 Dec 2026 14:07:05 GMT</pubDate>
       <sparkle:version>15</sparkle:version>

@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.3.1</title>
+      <pubDate>Tue, 29 Dec 2026 22:09:18 GMT</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Tieni premuta un&#x27;icona per mezzo secondo e si apre lo stesso menu del tasto destro, come nel Dock di macOS.</li><li>Entrando in una scena si aprono anche le app che macOS aveva chiuso di nascosto, e quelle rimaste aperte senza finestre ne mostrano una.</li><li>Esci è più affidabile, soprattutto con le app di Apple.</li><li>Se hai una scena sola, Sipario la mostra già aperta.</li><li>Sipario sta sempre al centro dello schermo: la scelta della posizione non c&#x27;è più nelle Impostazioni.</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.3.1/Sipario.zip" sparkle:edSignature="HICBh94bCEK3gBD4xXi8mlLRKj42SGzwXh/N8RExwCNS8dHfJlEe948xShGanuXPQdT0G2IYjuKBkGKxy5nlBQ==" length="5716756" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.3</title>
       <pubDate>Wed, 23 Dec 2026 09:18:06 GMT</pubDate>
       <sparkle:version>16</sparkle:version>

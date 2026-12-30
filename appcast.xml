@@ -4,6 +4,15 @@
     <title>Sipario</title>
     <language>it</language>
     <item>
+      <title>Versione 0.3.2</title>
+      <pubDate>Wed, 30 Dec 2026 17:11:51 GMT</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Tieni premuta un&#x27;icona e, senza rilasciare, scorri nel menu che si apre: scegli la voce su cui rilasci, come nel Dock di macOS. Per spostare un&#x27;icona basta trascinarla subito.</li><li>Se Sipario è aperto fuori dalla cartella Applicazioni te lo dice e si offre di spostarsi: da lì gli aggiornamenti arrivano.</li></ul>]]></description>
+      <enclosure url="https://github.com/alessandromoretti90/sipario-ota/releases/download/v0.3.2/Sipario.zip" sparkle:edSignature="7Xl9VmJ637MVsdQmnDHmJP6bBdQvTgnanRD7bpir7WV3IRL390GdZMCZdFjdXkxcNpJg1iMmPNRAt8nqinJMCQ==" length="5747046" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Versione 0.3.1</title>
       <pubDate>Tue, 29 Dec 2026 22:09:18 GMT</pubDate>
       <sparkle:version>17</sparkle:version>
